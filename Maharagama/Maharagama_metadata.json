@@ -7578,5 +7578,85 @@
     "rawPrice": 26000,
     "timestamp": "28 Nov 8:20 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6084,
+    "title": "Luxury Room For Rent In Colombo",
+    "price": "Rs 60,000 /tháng (~ 5.100.000 ₫)",
+    "url": "https://ikman.lk/en/ad/luxury-room-for-rent-in-colombo-for-rent-colombo",
+    "rawPrice": 60000,
+    "timestamp": "25 Nov 10:44 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6089,
+    "title": "Newly Built Luxury Rooms for Rent – Ladies Only Kaduwela",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/newly-built-luxury-rooms-for-rent-ladies-only-kaduwela-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "28 Nov 9:54 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6094,
+    "title": "Room For Rent In Maharagama",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-maharagama-for-rent-colombo-989",
+    "rawPrice": 25000,
+    "timestamp": "29 Nov 8:57 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6096,
+    "title": "මහරගම ගමිමාන පාර, පළවන පටුමගේ Annex කුලියට දීමට In Maharagama",
+    "price": "Rs 28,000 /tháng (~ 2.380.000 ₫)",
+    "url": "https://ikman.lk/en/ad/mhrgm-gmimaan-paar-pllvn-pttumgee-annex-kuliytt-diimtt-for-rent-colombo",
+    "rawPrice": 28000,
+    "timestamp": "28 Nov 8:12 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6100,
+    "title": "Rooms For Rent In Katunayake",
+    "price": "Rs 18,000 /tháng (~ 1.530.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-in-katunayake-for-rent-colombo-1",
+    "rawPrice": 18000,
+    "timestamp": "19 Nov 2:42 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6117,
+    "title": "Rooms for rent in Rathmalana",
+    "price": "Rs 28,000 /tháng (~ 2.380.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-in-rathmalana-for-rent-colombo-48",
+    "rawPrice": 28000,
+    "timestamp": "04 Nov 2:16 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6122,
+    "title": "Fully Furnished Air-Conditioned Single Room Annex in Nugegoda",
+    "price": "Rs 50,000 /tháng (~ 4.250.000 ₫)",
+    "url": "https://ikman.lk/en/ad/fully-furnished-air-conditioned-single-room-annex-in-nugegoda-for-rent-colombo-1",
+    "rawPrice": 50000,
+    "timestamp": "25 Nov 11:57 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6127,
+    "title": "Boys’ Rooms In Katubedda Moratuwa",
+    "price": "Rs 18,000 /tháng (~ 1.530.000 ₫)",
+    "url": "https://ikman.lk/en/ad/boys-rooms-in-katubedda-moratuwa-for-rent-colombo",
+    "rawPrice": 18000,
+    "timestamp": "28 Nov 2:29 am",
+    "gender": "Cả hai"
   }
 ]

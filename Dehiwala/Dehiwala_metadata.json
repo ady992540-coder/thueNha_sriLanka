@@ -8988,5 +8988,25 @@
     "rawPrice": 20000,
     "timestamp": "27 Nov 3:24 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6899,
+    "title": "Annex For Rent In Dehiwala",
+    "price": "Rs 48,000 /tháng (~ 4.080.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-dehiwala-for-rent-colombo-717",
+    "rawPrice": 48000,
+    "timestamp": "29 Nov 11:01 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6905,
+    "title": "Room For Rent In Rathmalana Dehiwala",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-rathmalana-dehiwala-for-rent-colombo",
+    "rawPrice": 45000,
+    "timestamp": "29 Nov 11:43 am",
+    "gender": "Cả hai"
   }
 ]

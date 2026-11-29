@@ -4818,5 +4818,15 @@
     "rawPrice": 18000,
     "timestamp": "28 Nov 2:29 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4310,
+    "title": "Room for Rent in Boralesgamuwa",
+    "price": "Rs 27,000 /tháng (~ 2.295.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-boralesgamuwa-for-rent-colombo-392",
+    "rawPrice": 27000,
+    "timestamp": "19 Nov 4:03 pm",
+    "gender": "Cả hai"
   }
 ]
