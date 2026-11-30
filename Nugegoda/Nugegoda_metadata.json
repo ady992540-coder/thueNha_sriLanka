@@ -11088,5 +11088,35 @@
     "rawPrice": 40000,
     "timestamp": "28 Nov 9:26 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 8884,
+    "title": "Rajagiriya- Luxury Upstair Annex, 1 Km From Junction Off Buthgamuwa Rd.",
+    "price": "Rs 125,000 /tháng (~ 10.625.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rajagiriya-upstair-annex-off-buthgamuwa-rd-for-rent-colombo",
+    "rawPrice": 125000,
+    "timestamp": "30 Nov 12:48 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 8892,
+    "title": "නුගේගොඩ කන්තාවන් 2කුට කාමර කුලියට දීමට ඇත",
+    "price": "Rs 14,500 /tháng (~ 1.232.500 ₫)",
+    "url": "https://ikman.lk/en/ad/nugeegodd-kntaavn-2kutt-kaamr-kuliytt-diimtt-aet-for-rent-colombo",
+    "rawPrice": 14500,
+    "timestamp": "30 Nov 12:50 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 8896,
+    "title": "Rajagiriya- Luxury Upstair Annex, 1 Km From Junction Off Buthgamuwa Rd.",
+    "price": "Rs 125,000 /tháng (~ 10.625.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rajagiriya-luxury-upstair-annex-1-km-from-junction-off-buthgamuwa-rd-for-rent-colombo-1",
+    "rawPrice": 125000,
+    "timestamp": "30 Nov 12:48 pm",
+    "gender": "Cả hai"
   }
 ]
