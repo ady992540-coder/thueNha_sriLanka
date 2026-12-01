@@ -7708,5 +7708,45 @@
     "rawPrice": 27000,
     "timestamp": "30 Nov 9:44 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6172,
+    "title": "Annexe for rent at Navinna",
+    "price": "Rs 38,000 /tháng (~ 3.230.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annexe-for-rent-at-navinna-for-rent-colombo",
+    "rawPrice": 38000,
+    "timestamp": "01 Dec 1:55 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6177,
+    "title": "කාමර 2 ක් ආහාර පාන සමඟ ශිෂ්‍යාවන්ට / තරුණ රැකියාවේ නියැලෙන කාන්තාවන්ට.",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/kaamr-2-k-aahaar-paan-smnng-shissyaavntt-trunn-raekiyaavee-niyaelen-kaantaavntt-for-rent-colombo-1",
+    "rawPrice": 45000,
+    "timestamp": "01 Dec 6:23 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6182,
+    "title": "Room with a Bathroom for Rent at Maharagama - 𝐁𝐑𝐄 48",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-with-a-bathroom-for-rent-at-maharagama-48-for-rent-colombo",
+    "rawPrice": 35000,
+    "timestamp": "30 Nov 10:06 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6184,
+    "title": "Room For Rent In Maharagama",
+    "price": "Rs 20,000 /tháng (~ 1.700.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-maharagama-for-rent-colombo-990",
+    "rawPrice": 20000,
+    "timestamp": "01 Dec 12:54 pm",
+    "gender": "Cả hai"
   }
 ]

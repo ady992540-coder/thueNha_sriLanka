@@ -5908,5 +5908,15 @@
     "rawPrice": 20000,
     "timestamp": "29 Nov 5:52 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4929,
+    "title": "Room For Rent Girls In Piliyandala",
+    "price": "Rs 17,500 /tháng (~ 1.487.500 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-girls-for-rent-colombo-157",
+    "rawPrice": 17500,
+    "timestamp": "01 Dec 3:02 pm",
+    "gender": "Cả hai"
   }
 ]

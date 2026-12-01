@@ -9018,5 +9018,15 @@
     "rawPrice": 25000,
     "timestamp": "30 Nov 8:55 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6939,
+    "title": "room for rent in kalubowila",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-kalubowila-for-rent-colombo-211",
+    "rawPrice": 35000,
+    "timestamp": "30 Nov 5:53 pm",
+    "gender": "Cả hai"
   }
 ]
