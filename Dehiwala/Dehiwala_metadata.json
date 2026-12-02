@@ -9028,5 +9028,45 @@
     "rawPrice": 35000,
     "timestamp": "30 Nov 5:53 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6956,
+    "title": "Room Dehiwala Only K",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-available-dehiwala-only-rs-25k-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "02 Dec 7:41 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6960,
+    "title": "Room Rent For A Professional - Maharagama",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-rent-for-a-professional-maharagama-for-rent-colombo-1",
+    "rawPrice": 35000,
+    "timestamp": "02 Dec 10:05 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6965,
+    "title": "Room With Attached Bathroom Only For Girls In Dehiwala",
+    "price": "Rs 40,000 /tháng (~ 3.400.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-with-attached-bathroom-only-for-girls-for-rent-colombo",
+    "rawPrice": 40000,
+    "timestamp": "02 Dec 11:35 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6970,
+    "title": "Room For Rent In Dehiwala",
+    "price": "Rs 10,500 /tháng (~ 892.500 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-dehiwala-for-rent-colombo-1195",
+    "rawPrice": 10500,
+    "timestamp": "01 Dec 9:12 pm",
+    "gender": "Cả hai"
   }
 ]

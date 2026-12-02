@@ -5918,5 +5918,35 @@
     "rawPrice": 17500,
     "timestamp": "01 Dec 3:02 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4946,
+    "title": "Boys Boding In Piliyandala",
+    "price": "Rs 20,000 /tháng (~ 1.700.000 ₫)",
+    "url": "https://ikman.lk/en/ad/boys-boding-in-piliyandala-for-rent-colombo-3",
+    "rawPrice": 20000,
+    "timestamp": "02 Dec 2:46 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4951,
+    "title": "Room Dehiwala Only K",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-available-dehiwala-only-rs-25k-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "02 Dec 7:41 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4955,
+    "title": "Room Rent For A Professional - Maharagama",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-rent-for-a-professional-maharagama-for-rent-colombo-1",
+    "rawPrice": 35000,
+    "timestamp": "02 Dec 10:05 pm",
+    "gender": "Cả hai"
   }
 ]

@@ -11148,5 +11148,35 @@
     "rawPrice": 10000,
     "timestamp": "01 Dec 9:30 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 8936,
+    "title": "Room Rent For A Professional - Maharagama",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-rent-for-a-professional-maharagama-for-rent-colombo-1",
+    "rawPrice": 35000,
+    "timestamp": "02 Dec 10:05 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 8941,
+    "title": "Room For Rent In Nugegoda",
+    "price": "Rs 60,000 /tháng (~ 5.100.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-for-rent-colombo-10402",
+    "rawPrice": 60000,
+    "timestamp": "02 Dec 7:24 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 8943,
+    "title": "Room Rent Executive Girls In Nugegoda",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-rent-executive-girls-in-nugegoda-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "02 Dec 11:30 am",
+    "gender": "Cả hai"
   }
 ]

@@ -7748,5 +7748,45 @@
     "rawPrice": 20000,
     "timestamp": "01 Dec 12:54 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6207,
+    "title": "Room Rent For A Professional - Maharagama",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-rent-for-a-professional-maharagama-for-rent-colombo-1",
+    "rawPrice": 35000,
+    "timestamp": "02 Dec 10:05 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6212,
+    "title": "Room for Rent at Maharagama (Girls)",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-rent-at-maharagamagirls-only-for-rent-colombo",
+    "rawPrice": 15000,
+    "timestamp": "02 Dec 10:47 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6217,
+    "title": "Room Dehiwala Only K",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-available-dehiwala-only-rs-25k-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "02 Dec 7:41 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6221,
+    "title": "Ground Floor Annex Rent In Nugegoda",
+    "price": "Rs 100,000 /tháng (~ 8.500.000 ₫)",
+    "url": "https://ikman.lk/en/ad/ground-floor-annex-rent-in-nugegoda-for-rent-colombo-1",
+    "rawPrice": 100000,
+    "timestamp": "02 Dec 9:32 am",
+    "gender": "Cả hai"
   }
 ]

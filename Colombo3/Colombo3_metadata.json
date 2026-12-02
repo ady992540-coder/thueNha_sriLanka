@@ -4838,5 +4838,25 @@
     "rawPrice": 20000,
     "timestamp": "29 Nov 5:52 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4344,
+    "title": "Colombo 3 - For Rent Ladies Twin Sharing Room Single Lady",
+    "price": "Rs 35,625 /tháng (~ 3.028.125 ₫)",
+    "url": "https://ikman.lk/en/ad/colombo-3-for-rent-ladies-twin-sharing-room-single-lady-for-rent-colombo-1",
+    "rawPrice": 35625,
+    "timestamp": "02 Dec 12:02 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4349,
+    "title": "Room Rent For A Professional - Maharagama",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-rent-for-a-professional-maharagama-for-rent-colombo-1",
+    "rawPrice": 35000,
+    "timestamp": "02 Dec 10:05 pm",
+    "gender": "Cả hai"
   }
 ]
