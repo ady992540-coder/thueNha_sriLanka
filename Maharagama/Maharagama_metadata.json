@@ -7788,5 +7788,35 @@
     "rawPrice": 100000,
     "timestamp": "02 Dec 9:32 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6238,
+    "title": "Annex (Only Ladies) Rent in Maharagama, Navinna",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-only-ladies-rent-in-maharagama-navinna-for-rent-colombo",
+    "rawPrice": 35000,
+    "timestamp": "03 Dec 12:17 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6243,
+    "title": "Girls Only Boarding (ගැහැණු ළමුන් ස්දහා පමණි) In Malabe",
+    "price": "Rs 17,000 /tháng (~ 1.445.000 ₫)",
+    "url": "https://ikman.lk/en/ad/girls-only-boarding-gaehaennu-llmun-sdhaa-pmnni-for-rent-colombo",
+    "rawPrice": 17000,
+    "timestamp": "01 Dec 9:12 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6248,
+    "title": "2 Seperate Rooms for Rent Nugegoda",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/2-seperate-rooms-for-rental-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "20 Oct 9:53 pm",
+    "gender": "Cả hai"
   }
 ]

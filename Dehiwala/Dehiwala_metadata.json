@@ -9068,5 +9068,25 @@
     "rawPrice": 10500,
     "timestamp": "01 Dec 9:12 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6987,
+    "title": "AIR-CONDITIONED DOUBLE ROOM AVAILABLE",
+    "price": "Rs 160,000 /tháng (~ 13.600.000 ₫)",
+    "url": "https://ikman.lk/en/ad/air-conditioned-double-room-available-for-rent-colombo",
+    "rawPrice": 160000,
+    "timestamp": "03 Dec 7:04 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6992,
+    "title": "Annex For Small Family In Dehiwala",
+    "price": "Rs 120,000 /tháng (~ 10.200.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-small-family-for-rent-colombo",
+    "rawPrice": 120000,
+    "timestamp": "03 Dec 12:08 pm",
+    "gender": "Cả hai"
   }
 ]

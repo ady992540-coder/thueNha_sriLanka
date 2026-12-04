@@ -11178,5 +11178,45 @@
     "rawPrice": 25000,
     "timestamp": "02 Dec 11:30 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 8971,
+    "title": "Boarding Room For Girls In Nugegoda",
+    "price": "Rs 40,000 /tháng (~ 3.400.000 ₫)",
+    "url": "https://ikman.lk/en/ad/boarding-room-for-girls-for-rent-colombo-22",
+    "rawPrice": 40000,
+    "timestamp": "03 Dec 3:38 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 8976,
+    "title": "Furnished 1 Bedroom Available for a Working Boy in Delkanda",
+    "price": "Rs 26,000 /tháng (~ 2.210.000 ₫)",
+    "url": "https://ikman.lk/en/ad/furnished-1-bedroom-available-for-a-working-boy-in-delkanda-for-rent-colombo",
+    "rawPrice": 26000,
+    "timestamp": "03 Dec 9:50 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 8979,
+    "title": "Room Rent For Executive Girls In Nugegoda",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-rent-for-executive-girls-in-nugegoda-for-rent-colombo-2",
+    "rawPrice": 25000,
+    "timestamp": "03 Dec 3:52 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 8984,
+    "title": "Rooms for Rent Nugegoda (Girls)",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-nugegoda-girls-for-rent-colombo-2",
+    "rawPrice": 15000,
+    "timestamp": "03 Dec 10:43 am",
+    "gender": "Cả hai"
   }
 ]
