@@ -5978,5 +5978,35 @@
     "rawPrice": 25000,
     "timestamp": "20 Oct 9:53 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4984,
+    "title": "Echo Holiday Apartment For Short Term Rent In Kottawa-Piliyandala",
+    "price": "Rs 3,500 /night (~ 297.500 ₫)",
+    "url": "https://ikman.lk/en/ad/echo-holiday-apartment-for-short-term-rent-in-kottawa-piliyandala-for-rent-colombo-3",
+    "rawPrice": 3500,
+    "timestamp": "04 Dec 4:34 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4988,
+    "title": "Annex For A Married Couple Or One Room To Professional Male - Maharagama",
+    "price": "Rs 55,000 /tháng (~ 4.675.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-a-married-couple-or-one-room-to-professional-male-maharagama-for-rent-colombo",
+    "rawPrice": 55000,
+    "timestamp": "04 Dec 8:12 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4993,
+    "title": "Annex For Rent Nelammahara In Piliyandala",
+    "price": "Rs 50,000 /tháng (~ 4.250.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-nelammahara-gaenu-llmyintt-pmnyi-for-rent-colombo",
+    "rawPrice": 50000,
+    "timestamp": "05 Dec 10:34 am",
+    "gender": "Cả hai"
   }
 ]

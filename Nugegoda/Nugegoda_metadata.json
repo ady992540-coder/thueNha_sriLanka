@@ -11218,5 +11218,25 @@
     "rawPrice": 15000,
     "timestamp": "03 Dec 10:43 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9007,
+    "title": "sharing room for rent girls / boys",
+    "price": "Rs 17,000 /tháng (~ 1.445.000 ₫)",
+    "url": "https://ikman.lk/en/ad/sharing-room-for-rent-girls-boys-for-rent-colombo",
+    "rawPrice": 17000,
+    "timestamp": "04 Dec 11:09 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9008,
+    "title": "Annex For A Married Couple Or One Room To Professional Male - Maharagama",
+    "price": "Rs 55,000 /tháng (~ 4.675.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-a-married-couple-or-one-room-to-professional-male-maharagama-for-rent-colombo",
+    "rawPrice": 55000,
+    "timestamp": "04 Dec 8:12 pm",
+    "gender": "Cả hai"
   }
 ]

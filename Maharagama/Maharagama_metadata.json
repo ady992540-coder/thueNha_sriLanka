@@ -7818,5 +7818,55 @@
     "rawPrice": 25000,
     "timestamp": "20 Oct 9:53 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6257,
+    "title": "Luxury Rooms/ Maharagama",
+    "price": "Rs 3,000 /night (~ 255.000 ₫)",
+    "url": "https://ikman.lk/en/ad/luxury-rooms-maharagama-for-rent-colombo-9",
+    "rawPrice": 3000,
+    "timestamp": "17 Nov 7:45 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6261,
+    "title": "Annex For A Married Couple Or One Room To Professional Male - Maharagama",
+    "price": "Rs 55,000 /tháng (~ 4.675.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-a-married-couple-or-one-room-to-professional-male-maharagama-for-rent-colombo",
+    "rawPrice": 55000,
+    "timestamp": "04 Dec 8:12 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6266,
+    "title": "Sharing Room For Girls Only In Maharagama",
+    "price": "Rs 20,000 /tháng (~ 1.700.000 ₫)",
+    "url": "https://ikman.lk/en/ad/sharing-room-for-girls-only-for-rent-colombo",
+    "rawPrice": 20000,
+    "timestamp": "05 Dec 9:15 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6271,
+    "title": "Fully Furnished Beautiful Luxury Room For Rent In Pamunuwa, Maharagama",
+    "price": "Rs 50,000 /tháng (~ 4.250.000 ₫)",
+    "url": "https://ikman.lk/en/ad/fully-furnished-beautiful-luxury-room-for-rent-in-pamunuwa-maharagama-for-rent-colombo",
+    "rawPrice": 50000,
+    "timestamp": "05 Dec 4:45 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6276,
+    "title": "Room (Only Ladies) For Rent in MaharagamaTown",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-only-ladies-for-rent-in-maharagamatown-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "04 Dec 2:46 pm",
+    "gender": "Cả hai"
   }
 ]

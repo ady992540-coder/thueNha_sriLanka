@@ -9088,5 +9088,75 @@
     "rawPrice": 120000,
     "timestamp": "03 Dec 12:08 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7005,
+    "title": "Kalubowila Rent For Annex",
+    "price": "Rs 40,000 /tháng (~ 3.400.000 ₫)",
+    "url": "https://ikman.lk/en/ad/kalubowila-rent-for-annex-for-rent-colombo",
+    "rawPrice": 40000,
+    "timestamp": "05 Dec 8:30 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7009,
+    "title": "Fully Tilld 1st Floor Annex Rent In Attidiya Main Road (1 Bedroom )",
+    "price": "Rs 42,000 /tháng (~ 3.570.000 ₫)",
+    "url": "https://ikman.lk/en/ad/fully-tilld-1st-floor-annex-rent-in-attidiya-main-road-1-bedroom-for-rent-colombo",
+    "rawPrice": 42000,
+    "timestamp": "05 Dec 12:38 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7013,
+    "title": "Room For Rent In Dehiwala (Male)",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-dehiwala-male-for-rent-colombo-4",
+    "rawPrice": 25000,
+    "timestamp": "04 Dec 3:59 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7017,
+    "title": "Room For Rent IN Dehiwala",
+    "price": "Rs 23,000 /tháng (~ 1.955.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-dehiwala-for-rent-colombo-1196",
+    "rawPrice": 23000,
+    "timestamp": "04 Dec 3:21 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7018,
+    "title": "Rooms for Gentlemen - Dehiwala",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-gentlemen-dehiwala-for-rent-colombo-1",
+    "rawPrice": 25000,
+    "timestamp": "04 Dec 12:17 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7035,
+    "title": "Rooms For Rent In Dehiwala – Only Girls",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-in-dehiwala-only-girls-for-rent-colombo-5",
+    "rawPrice": 15000,
+    "timestamp": "04 Dec 9:24 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7039,
+    "title": "Annex For A Married Couple Or One Room To Professional Male - Maharagama",
+    "price": "Rs 55,000 /tháng (~ 4.675.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-a-married-couple-or-one-room-to-professional-male-maharagama-for-rent-colombo",
+    "rawPrice": 55000,
+    "timestamp": "04 Dec 8:12 pm",
+    "gender": "Cả hai"
   }
 ]
