@@ -9158,5 +9158,35 @@
     "rawPrice": 55000,
     "timestamp": "04 Dec 8:12 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7053,
+    "title": "room for rent -For Reservations & Inquiries",
+    "price": "Rs 6,000 /tháng (~ 510.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-for-reservations-and-inquiries-for-rent-colombo",
+    "rawPrice": 6000,
+    "timestamp": "06 Dec 8:20 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7056,
+    "title": "3rd floor annex for rent in dehiwala",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/3rd-floor-annex-for-rent-in-dehiwala-for-rent-colombo",
+    "rawPrice": 45000,
+    "timestamp": "05 Dec 5:20 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7061,
+    "title": "Room for Rent in Dehiwala,Karagampitiya",
+    "price": "Rs 30,000 /tháng (~ 2.550.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-dehiwalakaragampitiya-for-rent-colombo-1",
+    "rawPrice": 30000,
+    "timestamp": "05 Dec 12:56 pm",
+    "gender": "Cả hai"
   }
 ]

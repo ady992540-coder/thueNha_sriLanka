@@ -11238,5 +11238,35 @@
     "rawPrice": 55000,
     "timestamp": "04 Dec 8:12 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9025,
+    "title": "Rooms For Rent Office Girls On Sharing Basis In Nugegoda",
+    "price": "Rs 12,000 /tháng (~ 1.020.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-office-girls-on-sharing-basis-for-rent-colombo-2",
+    "rawPrice": 12000,
+    "timestamp": "06 Dec 10:16 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9030,
+    "title": "A Room for Lady/Girl Papiliyana",
+    "price": "Rs 22,000 /tháng (~ 1.870.000 ₫)",
+    "url": "https://ikman.lk/en/ad/a-room-for-lady-girl-papiliyana-for-rent-colombo",
+    "rawPrice": 22000,
+    "timestamp": "05 Dec 7:22 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9033,
+    "title": "Holiday Home for Rent in Nugegoda",
+    "price": "Rs 8,600 /night (~ 731.000 ₫)",
+    "url": "https://ikman.lk/en/ad/holiday-home-for-rent-in-nugegoda-for-rent-colombo",
+    "rawPrice": 8600,
+    "timestamp": "16 Oct 2:50 pm",
+    "gender": "Cả hai"
   }
 ]

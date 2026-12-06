@@ -7868,5 +7868,25 @@
     "rawPrice": 25000,
     "timestamp": "04 Dec 2:46 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6293,
+    "title": "Annex For Rent (Only Ladies) Maharagama",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-only-ladies-maharagama-for-rent-colombo",
+    "rawPrice": 35000,
+    "timestamp": "05 Dec 4:49 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6298,
+    "title": "Annex For Rent – Katuwawala, Boralesgamuwa",
+    "price": "Rs 23,000 /tháng (~ 1.955.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-katuwawala-boralesgamuwa-for-rent-colombo",
+    "rawPrice": 23000,
+    "timestamp": "05 Dec 2:08 pm",
+    "gender": "Cả hai"
   }
 ]
