@@ -11268,5 +11268,15 @@
     "rawPrice": 8600,
     "timestamp": "16 Oct 2:50 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9044,
+    "title": "Rooms For Rent - Pita Kotte (Male Only)",
+    "price": "Rs 40,000 /tháng (~ 3.400.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-pita-kotte-male-only-for-rent-colombo-1",
+    "rawPrice": 40000,
+    "timestamp": "07 Dec 11:05 am",
+    "gender": "Cả hai"
   }
 ]
