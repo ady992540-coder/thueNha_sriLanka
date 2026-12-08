@@ -11278,5 +11278,45 @@
     "rawPrice": 40000,
     "timestamp": "07 Dec 11:05 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9061,
+    "title": "Studio Type Ground Floor Annex For Rent In Mirihana Nugegoda",
+    "price": "Rs 110,000 /tháng (~ 9.350.000 ₫)",
+    "url": "https://ikman.lk/en/ad/studio-type-ground-floor-annex-for-rent-in-mirihana-nugegoda-for-rent-colombo",
+    "rawPrice": 110000,
+    "timestamp": "07 Dec 10:38 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9069,
+    "title": "Nugegoda - Annex for rent",
+    "price": "Rs 150,000 /tháng (~ 12.750.000 ₫)",
+    "url": "https://ikman.lk/en/ad/nugegoda-annex-for-rent-for-rent-colombo-5",
+    "rawPrice": 150000,
+    "timestamp": "07 Dec 8:13 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9076,
+    "title": "Fully Furnished 2 Bedroom Annex for Rent at Nugegoda (EM074RH)",
+    "price": "Rs 150,000 /tháng (~ 12.750.000 ₫)",
+    "url": "https://ikman.lk/en/ad/fully-furnished-2-bedroom-annex-for-rent-at-nugegoda-em074rh-for-rent-colombo",
+    "rawPrice": 150000,
+    "timestamp": "07 Dec 7:57 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9083,
+    "title": "Annex For A Married Couple - Maharagama",
+    "price": "Rs 55,000 /tháng (~ 4.675.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-a-married-couple-maharagama-for-rent-colombo",
+    "rawPrice": 55000,
+    "timestamp": "08 Dec 7:08 am",
+    "gender": "Cả hai"
   }
 ]
