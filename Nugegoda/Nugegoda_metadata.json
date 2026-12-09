@@ -11318,5 +11318,15 @@
     "rawPrice": 55000,
     "timestamp": "08 Dec 7:08 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9100,
+    "title": "Furnished Room for Lady Nugegoda",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/furnished-room-for-lady-nugegoda-for-rent-colombo",
+    "rawPrice": 35000,
+    "timestamp": "09 Dec 12:05 pm",
+    "gender": "Cả hai"
   }
 ]

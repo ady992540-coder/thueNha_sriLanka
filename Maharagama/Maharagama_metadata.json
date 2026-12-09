@@ -7928,5 +7928,55 @@
     "rawPrice": 20000,
     "timestamp": "08 Dec 7:57 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6347,
+    "title": "Rooms For Working Girls In Maharagama",
+    "price": "Rs 19,500 /tháng (~ 1.657.500 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-working-girls-for-rent-colombo",
+    "rawPrice": 19500,
+    "timestamp": "09 Dec 3:52 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6352,
+    "title": "Short Stay / Daily Room For Rent In Maharagama Day",
+    "price": "Rs 5,000 /tháng (~ 425.000 ₫)",
+    "url": "https://ikman.lk/en/ad/short-stay-daily-room-for-rent-in-maharagama-rs-5000-day-for-rent-colombo-1",
+    "rawPrice": 5000,
+    "timestamp": "09 Dec 10:55 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6357,
+    "title": "Sharing Room For Rent In Navinna(Girls Only) Maharagama",
+    "price": "Rs 17,500 /tháng (~ 1.487.500 ₫)",
+    "url": "https://ikman.lk/en/ad/sharing-room-for-rent-in-navinnagirls-only-maharagama-for-rent-colombo-1",
+    "rawPrice": 17500,
+    "timestamp": "08 Dec 11:36 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6360,
+    "title": "Single Room For Rent In Angoda",
+    "price": "Rs 24,000 /tháng (~ 2.040.000 ₫)",
+    "url": "https://ikman.lk/en/ad/single-room-for-rent-for-rent-colombo-50",
+    "rawPrice": 24000,
+    "timestamp": "08 Dec 1:50 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6365,
+    "title": "Annexes For Rent In Wickramasinghepura, ITN Road Thalawatugoda",
+    "price": "Rs 60,000 /tháng (~ 5.100.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annexes-for-rent-in-wickramasinghepura-itn-road-thalawatugoda-for-rent-colombo",
+    "rawPrice": 60000,
+    "timestamp": "09 Dec 1:31 pm",
+    "gender": "Cả hai"
   }
 ]
