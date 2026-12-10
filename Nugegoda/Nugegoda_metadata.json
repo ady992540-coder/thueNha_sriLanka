@@ -11328,5 +11328,75 @@
     "rawPrice": 35000,
     "timestamp": "09 Dec 12:05 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9117,
+    "title": "Room For Rent In Hokandara (Only Boy) Athurugiriya",
+    "price": "Rs 27,000 /tháng (~ 2.295.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-hokandara-only-boy-athurugiriya-for-rent-colombo",
+    "rawPrice": 27000,
+    "timestamp": "30 Nov 9:44 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9121,
+    "title": "Room For Girls In Nugegoda",
+    "price": "Rs 12,500 /tháng (~ 1.062.500 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-girls-for-rent-colombo-532",
+    "rawPrice": 12500,
+    "timestamp": "10 Dec 12:08 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9126,
+    "title": "Annex To Be Rented In Nugegoda",
+    "price": "Rs 30,000 /tháng (~ 2.550.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-to-be-rented-in-nugegoda-for-rent-colombo",
+    "rawPrice": 30000,
+    "timestamp": "10 Dec 11:55 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9127,
+    "title": "Rooms Rent for ( boys) in Nugegoda",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-rent-for-boys-in-nugegoda-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "10 Dec 10:08 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9132,
+    "title": "Rooms for Rent – Delkanda",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-delkanda-for-rent-colombo-1",
+    "rawPrice": 45000,
+    "timestamp": "09 Dec 8:56 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9149,
+    "title": "Girls Only Boarding (ගැහැණු ළමුන් ස්දහා පමණි) In Malabe",
+    "price": "Rs 17,000 /tháng (~ 1.445.000 ₫)",
+    "url": "https://ikman.lk/en/ad/girls-only-boarding-gaehaennu-llmun-sdhaa-pmnni-for-rent-colombo",
+    "rawPrice": 17000,
+    "timestamp": "01 Dec 9:12 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9154,
+    "title": "Annexes For Rent In Wickramasinghepura, ITN Road Thalawatugoda",
+    "price": "Rs 60,000 /tháng (~ 5.100.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annexes-for-rent-in-wickramasinghepura-itn-road-thalawatugoda-for-rent-colombo",
+    "rawPrice": 60000,
+    "timestamp": "09 Dec 1:31 pm",
+    "gender": "Cả hai"
   }
 ]

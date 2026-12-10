@@ -7978,5 +7978,25 @@
     "rawPrice": 60000,
     "timestamp": "09 Dec 1:31 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6382,
+    "title": "Rooms for Rent – Maharagama (Ladies Only)",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-maharagama-ladies-only-for-rent-colombo-4",
+    "rawPrice": 15000,
+    "timestamp": "09 Dec 4:32 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6387,
+    "title": "Annexe For Long Term Rent In Kohuwala",
+    "price": "Rs 60,000 /tháng (~ 5.100.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annexe-for-long-term-rent-in-kohuwala-for-rent-colombo",
+    "rawPrice": 60000,
+    "timestamp": "10 Dec 11:42 am",
+    "gender": "Cả hai"
   }
 ]
