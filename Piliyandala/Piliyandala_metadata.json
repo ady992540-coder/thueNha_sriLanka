@@ -6048,5 +6048,35 @@
     "rawPrice": 60000,
     "timestamp": "10 Dec 11:42 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5055,
+    "title": "Room for Rent - Kelaniya",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-kelaniya-for-rent-gampaha-105",
+    "rawPrice": 15000,
+    "timestamp": "15 Nov 8:34 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5060,
+    "title": "2 Bedroom Luxury Furnished Annex Rent Nugegoda Raymond Road",
+    "price": "Rs 140,000 /tháng (~ 11.900.000 ₫)",
+    "url": "https://ikman.lk/en/ad/2-bedroom-luxury-furnished-annex-rent-nugegoda-raymond-road-for-rent-colombo",
+    "rawPrice": 140000,
+    "timestamp": "05 Dec 9:17 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5065,
+    "title": "Attached Bathroom With Balcony In Piliyandala",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/attached-bathroom-with-balcony-for-rent-colombo",
+    "rawPrice": 35000,
+    "timestamp": "11 Dec 11:24 am",
+    "gender": "Cả hai"
   }
 ]

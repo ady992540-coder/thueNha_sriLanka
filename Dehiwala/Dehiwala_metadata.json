@@ -9248,5 +9248,65 @@
     "rawPrice": 16000,
     "timestamp": "10 Dec 10:06 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7147,
+    "title": "Room for Rent - Kelaniya",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-kelaniya-for-rent-gampaha-105",
+    "rawPrice": 15000,
+    "timestamp": "15 Nov 8:34 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7152,
+    "title": "Room for Working Boys in Dehiwala with Parking",
+    "price": "Rs 12,500 /tháng (~ 1.062.500 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-working-boys-in-dehiwala-with-parking-rs-12500-for-rent-colombo",
+    "rawPrice": 12500,
+    "timestamp": "18 Nov 9:51 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7157,
+    "title": "Sharing Room for Ladies Dehiwala",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/sharing-room-for-ladies-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "27 Nov 3:29 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7160,
+    "title": "Rooms For Girls In Dehiwala",
+    "price": "Rs 11,500 /tháng (~ 977.500 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-girls-for-rent-colombo-598",
+    "rawPrice": 11500,
+    "timestamp": "11 Dec 7:12 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7163,
+    "title": "2nd Floor 1 Bedroom Annex Portion For Rent In Dehiwala Town",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/2nd-floor-1-bedroom-annex-portion-for-rent-in-dehiwala-town-for-rent-colombo",
+    "rawPrice": 45000,
+    "timestamp": "11 Dec 7:30 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7183,
+    "title": "ground floor annex for rent in dehiwala",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/ground-floor-annex-for-rent-in-dehiwala-for-rent-colombo",
+    "rawPrice": 35000,
+    "timestamp": "10 Dec 8:54 pm",
+    "gender": "Cả hai"
   }
 ]

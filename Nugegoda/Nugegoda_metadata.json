@@ -11398,5 +11398,85 @@
     "rawPrice": 60000,
     "timestamp": "09 Dec 1:31 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9167,
+    "title": "Room for Rent - Kelaniya",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-kelaniya-for-rent-gampaha-105",
+    "rawPrice": 15000,
+    "timestamp": "15 Nov 8:34 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9172,
+    "title": "Room For Rent In Pagoda Road Nugegoda",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-pagoda-road-nugegoda-for-rent-colombo-1",
+    "rawPrice": 25000,
+    "timestamp": "29 Nov 7:15 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9177,
+    "title": "Single Room For Rent In Angoda",
+    "price": "Rs 24,000 /tháng (~ 2.040.000 ₫)",
+    "url": "https://ikman.lk/en/ad/single-room-for-rent-for-rent-colombo-50",
+    "rawPrice": 24000,
+    "timestamp": "08 Dec 1:50 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9182,
+    "title": "Newly Built Annex For Rent - Wijerama In Nugegoda",
+    "price": "Rs 50,000 /tháng (~ 4.250.000 ₫)",
+    "url": "https://ikman.lk/en/ad/newly-built-annex-for-rent-wijerama-in-nugegoda-for-rent-colombo",
+    "rawPrice": 50000,
+    "timestamp": "11 Dec 3:23 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9187,
+    "title": "Annex For Rent In Udahamulla(Upstairs) Nugegoda",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-udahamullaupstairs-for-rent-colombo",
+    "rawPrice": 35000,
+    "timestamp": "11 Dec 10:41 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9200,
+    "title": "2 Bedroom Luxury Furnished Annex Rent Nugegoda Raymond Road",
+    "price": "Rs 140,000 /tháng (~ 11.900.000 ₫)",
+    "url": "https://ikman.lk/en/ad/2-bedroom-luxury-furnished-annex-rent-nugegoda-raymond-road-for-rent-colombo",
+    "rawPrice": 140000,
+    "timestamp": "05 Dec 9:17 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9205,
+    "title": "2 Seperate Rooms For Rent Nugegoda",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/2-seperate-rooms-for-rent-nugegoda-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "11 Dec 8:09 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9209,
+    "title": "Annexe For Long Term Rent In Kohuwala",
+    "price": "Rs 60,000 /tháng (~ 5.100.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annexe-for-long-term-rent-in-kohuwala-for-rent-colombo",
+    "rawPrice": 60000,
+    "timestamp": "11 Dec 5:52 pm",
+    "gender": "Cả hai"
   }
 ]
