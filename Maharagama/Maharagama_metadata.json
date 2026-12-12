@@ -8038,5 +8038,25 @@
     "rawPrice": 25000,
     "timestamp": "11 Dec 8:09 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6424,
+    "title": "කාමර පහසුකම් ( Shearing Room ) තරුන කාන්තාවන් / ශිෂ්‍යාවන්ට",
+    "price": "Rs 20,000 /tháng (~ 1.700.000 ₫)",
+    "url": "https://ikman.lk/en/ad/kaamr-phsukm-shearing-room-trun-kaantaavn-shissyaavntt-for-rent-colombo",
+    "rawPrice": 20000,
+    "timestamp": "12 Dec 9:47 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6429,
+    "title": "Room For Rent In Maharagama",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-for-rent-colombo-10413",
+    "rawPrice": 15000,
+    "timestamp": "12 Dec 7:09 am",
+    "gender": "Cả hai"
   }
 ]

@@ -6078,5 +6078,35 @@
     "rawPrice": 35000,
     "timestamp": "11 Dec 11:24 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5082,
+    "title": "2 Seperate Rooms For Rent Nugegoda",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/2-seperate-rooms-for-rent-nugegoda-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "11 Dec 8:09 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5086,
+    "title": "Room Rent // Attached Bathroom With Balcony In Piliyandala",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-rent-attached-bathroom-with-balcony-in-piliyandala-for-rent-colombo-1",
+    "rawPrice": 35000,
+    "timestamp": "12 Dec 9:35 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5091,
+    "title": "Newly Refurbished 3 Bed, 2 Bathroom Annex For Rent In Moratuwa",
+    "price": "Rs 55,000 /tháng (~ 4.675.000 ₫)",
+    "url": "https://ikman.lk/en/ad/newly-refurbished-3-bed2-bathroom-annex-for-rent-for-rent-colombo",
+    "rawPrice": 55000,
+    "timestamp": "12 Dec 3:28 pm",
+    "gender": "Cả hai"
   }
 ]

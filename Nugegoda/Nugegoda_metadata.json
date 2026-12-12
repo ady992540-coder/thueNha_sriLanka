@@ -11478,5 +11478,35 @@
     "rawPrice": 60000,
     "timestamp": "11 Dec 5:52 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9219,
+    "title": "Newly Refurbished 3 Bed, 2 Bathroom Annex For Rent In Moratuwa",
+    "price": "Rs 55,000 /tháng (~ 4.675.000 ₫)",
+    "url": "https://ikman.lk/en/ad/newly-refurbished-3-bed2-bathroom-annex-for-rent-for-rent-colombo",
+    "rawPrice": 55000,
+    "timestamp": "12 Dec 3:28 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9229,
+    "title": "Room Rent For Boys In Nugegoda",
+    "price": "Rs 20,000 /tháng (~ 1.700.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-rent-for-boys-for-rent-colombo-12",
+    "rawPrice": 20000,
+    "timestamp": "12 Dec 1:15 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9234,
+    "title": "Annex For Rent - Wijerama In Nugegoda",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-wijerama-in-nugegoda-for-rent-colombo",
+    "rawPrice": 35000,
+    "timestamp": "12 Dec 4:54 pm",
+    "gender": "Cả hai"
   }
 ]

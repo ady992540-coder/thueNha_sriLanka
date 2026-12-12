@@ -9308,5 +9308,15 @@
     "rawPrice": 35000,
     "timestamp": "10 Dec 8:54 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7200,
+    "title": "Newly Refurbished 3 Bed, 2 Bathroom Annex For Rent In Moratuwa",
+    "price": "Rs 55,000 /tháng (~ 4.675.000 ₫)",
+    "url": "https://ikman.lk/en/ad/newly-refurbished-3-bed2-bathroom-annex-for-rent-for-rent-colombo",
+    "rawPrice": 55000,
+    "timestamp": "12 Dec 3:28 pm",
+    "gender": "Cả hai"
   }
 ]
