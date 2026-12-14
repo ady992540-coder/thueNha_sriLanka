@@ -9328,5 +9328,55 @@
     "rawPrice": 35000,
     "timestamp": "13 Dec 5:59 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7243,
+    "title": "Annexe For Long Term Rent In Kohuwala",
+    "price": "Rs 60,000 /tháng (~ 5.100.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annexe-for-long-term-rent-in-kohuwala-for-rent-colombo",
+    "rawPrice": 60000,
+    "timestamp": "11 Dec 5:52 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7248,
+    "title": "ROOM FOR RENT",
+    "price": "Rs 13,000 /tháng (~ 1.105.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-for-rent-colombo-10408",
+    "rawPrice": 13000,
+    "timestamp": "14 Dec 12:55 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7253,
+    "title": "annex for rent in kaudana",
+    "price": "Rs 40,000 /tháng (~ 3.400.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-kaudana-for-rent-colombo",
+    "rawPrice": 40000,
+    "timestamp": "14 Dec 12:36 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7255,
+    "title": "2 Seperate Rooms For Rent Nugegoda",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/2-seperate-rooms-for-rent-nugegoda-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "11 Dec 8:09 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7259,
+    "title": "Room For Rent In Maharagama (For Man Only) Whatsapp Call Only",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-maharagama-for-man-only-whatsapp-call-only-for-rent-colombo",
+    "rawPrice": 35000,
+    "timestamp": "14 Dec 1:24 am",
+    "gender": "Cả hai"
   }
 ]
