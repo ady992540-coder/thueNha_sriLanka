@@ -9378,5 +9378,45 @@
     "rawPrice": 35000,
     "timestamp": "14 Dec 1:24 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7276,
+    "title": "Room for Rent in Kalubovila near Hospital only Ladies",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-kalubovila-near-hospital-only-ladies-for-rent-colombo",
+    "rawPrice": 15000,
+    "timestamp": "15 Dec 3:42 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7278,
+    "title": "Room for Rent in Dehiwala ( Girls Only )",
+    "price": "Rs 20,000 /tháng (~ 1.700.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-dehiwala-girls-only-for-rent-colombo",
+    "rawPrice": 20000,
+    "timestamp": "15 Dec 12:25 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7283,
+    "title": "Boarding Annex Unit Dehiwala",
+    "price": "Rs 20,000 /tháng (~ 1.700.000 ₫)",
+    "url": "https://ikman.lk/en/ad/boarding-annex-unit-dehiwala-for-rent-colombo",
+    "rawPrice": 20000,
+    "timestamp": "15 Dec 11:13 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7288,
+    "title": "Girls’ Boarding Rooms For Rent – Near Dehiwala Flyover",
+    "price": "Rs 10,000 /tháng (~ 850.000 ₫)",
+    "url": "https://ikman.lk/en/ad/girls-boarding-rooms-for-rent-near-dehiwala-flyover-for-rent-colombo-2",
+    "rawPrice": 10000,
+    "timestamp": "15 Dec 11:31 am",
+    "gender": "Cả hai"
   }
 ]

@@ -11528,5 +11528,15 @@
     "rawPrice": 35000,
     "timestamp": "14 Dec 1:24 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9281,
+    "title": "Furnished Room for Rent",
+    "price": "Rs 40,000 /tháng (~ 3.400.000 ₫)",
+    "url": "https://ikman.lk/en/ad/furnished-room-for-rent-for-rent-colombo-55",
+    "rawPrice": 40000,
+    "timestamp": "15 Dec 5:07 pm",
+    "gender": "Cả hai"
   }
 ]
