@@ -5008,5 +5008,35 @@
     "rawPrice": 35000,
     "timestamp": "14 Dec 1:24 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4530,
+    "title": "Annex For Small Family In Dehiwala",
+    "price": "Rs 120,000 /tháng (~ 10.200.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-small-family-for-rent-colombo",
+    "rawPrice": 120000,
+    "timestamp": "03 Dec 12:08 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4535,
+    "title": "𝗚𝗿𝗼𝘂𝗻𝗱 𝗙𝗹𝗼𝗼𝗿 𝗛𝗼𝘂𝘀𝗲 𝗙𝗼𝗿 𝗥𝗲𝗻𝘁 𝗖𝗼𝗹𝗼𝗺𝗯𝗼 𝟯",
+    "price": "Rs 275,000 /tháng (~ 23.375.000 ₫)",
+    "url": "https://ikman.lk/en/ad/for-rent-colombo-426",
+    "rawPrice": 275000,
+    "timestamp": "16 Dec 2:22 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4540,
+    "title": "3rd floor annex for rent in dehiwala",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/3rd-floor-annex-for-rent-in-dehiwala-for-rent-colombo",
+    "rawPrice": 45000,
+    "timestamp": "08 Dec 11:21 am",
+    "gender": "Cả hai"
   }
 ]

@@ -9418,5 +9418,25 @@
     "rawPrice": 10000,
     "timestamp": "15 Dec 11:31 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7305,
+    "title": "Girls Only Boarding (ගැහැණු ළමුන් ස්දහා පමණි) In Malabe",
+    "price": "Rs 17,000 /tháng (~ 1.445.000 ₫)",
+    "url": "https://ikman.lk/en/ad/girls-only-boarding-gaehaennu-llmun-sdhaa-pmnni-for-rent-colombo",
+    "rawPrice": 17000,
+    "timestamp": "01 Dec 9:12 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7310,
+    "title": "Boys’ Boarding Rooms For Rent – Near Dehiwala Flyover",
+    "price": "Rs 7,000 /tháng (~ 595.000 ₫)",
+    "url": "https://ikman.lk/en/ad/boys-boarding-rooms-for-rent-near-dehiwala-flyover-for-rent-colombo",
+    "rawPrice": 7000,
+    "timestamp": "16 Dec 9:30 am",
+    "gender": "Cả hai"
   }
 ]

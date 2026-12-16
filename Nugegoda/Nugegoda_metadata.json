@@ -11538,5 +11538,35 @@
     "rawPrice": 40000,
     "timestamp": "15 Dec 5:07 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9298,
+    "title": "3rd floor annex for rent in dehiwala",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/3rd-floor-annex-for-rent-in-dehiwala-for-rent-colombo",
+    "rawPrice": 45000,
+    "timestamp": "08 Dec 11:21 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9303,
+    "title": "Rooms For Rent (Girls Only) Nugegoda",
+    "price": "Rs 10,000 /tháng (~ 850.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-girls-only-nugegoda-for-rent-colombo",
+    "rawPrice": 10000,
+    "timestamp": "16 Dec 10:48 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9305,
+    "title": "Annex For Small Family In Dehiwala",
+    "price": "Rs 120,000 /tháng (~ 10.200.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-small-family-for-rent-colombo",
+    "rawPrice": 120000,
+    "timestamp": "03 Dec 12:08 pm",
+    "gender": "Cả hai"
   }
 ]

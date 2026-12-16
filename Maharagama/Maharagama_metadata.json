@@ -8098,5 +8098,35 @@
     "rawPrice": 35000,
     "timestamp": "15 Dec 7:10 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6494,
+    "title": "3rd floor annex for rent in dehiwala",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/3rd-floor-annex-for-rent-in-dehiwala-for-rent-colombo",
+    "rawPrice": 45000,
+    "timestamp": "08 Dec 11:21 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6499,
+    "title": "Room For Rent In Maharagama - Nawinna Junction.",
+    "price": "Rs 20,000 /tháng (~ 1.700.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-maharagama-nawinna-junction-for-rent-colombo",
+    "rawPrice": 20000,
+    "timestamp": "16 Dec 9:26 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6504,
+    "title": "Annex For Small Family In Dehiwala",
+    "price": "Rs 120,000 /tháng (~ 10.200.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-small-family-for-rent-colombo",
+    "rawPrice": 120000,
+    "timestamp": "03 Dec 12:08 pm",
+    "gender": "Cả hai"
   }
 ]
