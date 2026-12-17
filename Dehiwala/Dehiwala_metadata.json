@@ -9438,5 +9438,15 @@
     "rawPrice": 7000,
     "timestamp": "16 Dec 9:30 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7323,
+    "title": "Short-Term Apartment Rental – Dehiwala-CSM102",
+    "price": "Rs 12,000 /night (~ 1.020.000 ₫)",
+    "url": "https://ikman.lk/en/ad/short-term-apartment-rental-dehiwala-csm102-for-rent-colombo",
+    "rawPrice": 12000,
+    "timestamp": "16 Dec 12:01 pm",
+    "gender": "Cả hai"
   }
 ]

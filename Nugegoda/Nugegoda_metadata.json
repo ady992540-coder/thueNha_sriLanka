@@ -11568,5 +11568,25 @@
     "rawPrice": 120000,
     "timestamp": "03 Dec 12:08 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9317,
+    "title": "Room For Rent In Nugegoda",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-for-rent-colombo-10415",
+    "rawPrice": 15000,
+    "timestamp": "16 Dec 8:22 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9320,
+    "title": "Furnished annex Rent",
+    "price": "Rs 40,000 /tháng (~ 3.400.000 ₫)",
+    "url": "https://ikman.lk/en/ad/furnished-annex-rent-for-rent-colombo",
+    "rawPrice": 40000,
+    "timestamp": "17 Dec 5:31 am",
+    "gender": "Cả hai"
   }
 ]

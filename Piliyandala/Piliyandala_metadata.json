@@ -6138,5 +6138,15 @@
     "rawPrice": 6500,
     "timestamp": "15 Dec 2:17 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5178,
+    "title": "Annex For Rent In Piliyandala",
+    "price": "Rs 50,000 /tháng (~ 4.250.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-piliyandala-for-rent-colombo-370",
+    "rawPrice": 50000,
+    "timestamp": "17 Dec 6:49 am",
+    "gender": "Cả hai"
   }
 ]
