@@ -11588,5 +11588,15 @@
     "rawPrice": 40000,
     "timestamp": "17 Dec 5:31 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9335,
+    "title": "Room For Rent Nugegoda – Males Only",
+    "price": "Rs 20,000 /tháng (~ 1.700.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-nugegoda-males-only-for-rent-colombo-5",
+    "rawPrice": 20000,
+    "timestamp": "17 Dec 4:06 pm",
+    "gender": "Cả hai"
   }
 ]

@@ -8128,5 +8128,25 @@
     "rawPrice": 120000,
     "timestamp": "03 Dec 12:08 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6513,
+    "title": "Fully Furnished Semi Luxury Annex For Rent At Maharagama",
+    "price": "Rs 55,000 /tháng (~ 4.675.000 ₫)",
+    "url": "https://ikman.lk/en/ad/fully-furnished-semi-luxury-annex-for-rent-at-maharagama-for-rent-colombo",
+    "rawPrice": 55000,
+    "timestamp": "17 Dec 10:34 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6518,
+    "title": "Rooms For Rent – Maharagama",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-maharagama-for-rent-colombo-21",
+    "rawPrice": 25000,
+    "timestamp": "17 Dec 11:50 am",
+    "gender": "Cả hai"
   }
 ]
