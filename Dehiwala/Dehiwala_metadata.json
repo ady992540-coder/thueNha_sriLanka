@@ -9468,5 +9468,25 @@
     "rawPrice": 30000,
     "timestamp": "17 Dec 1:22 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7365,
+    "title": "Room For Rent - A Young Student Or Professional In Dehiwala",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-a-young-student-or-professional-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "18 Dec 2:03 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7369,
+    "title": "Girls’ Boarding Rooms For Rent – Near Dehiwala Flyover",
+    "price": "Rs 10,000 /tháng (~ 850.000 ₫)",
+    "url": "https://ikman.lk/en/ad/girls-boarding-rooms-for-rent-near-dehiwala-flyover-for-rent-colombo-3",
+    "rawPrice": 10000,
+    "timestamp": "18 Dec 2:24 pm",
+    "gender": "Cả hai"
   }
 ]

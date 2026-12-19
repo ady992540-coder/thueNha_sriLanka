@@ -8148,5 +8148,25 @@
     "rawPrice": 25000,
     "timestamp": "17 Dec 11:50 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6531,
+    "title": "Single/Sharing Room For Rent In Navinna(Girls Only) Maharagama",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/single-sharing-room-for-rent-in-navinnagirls-only-maharagama-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "18 Dec 10:50 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6536,
+    "title": "Fully Furnished Holiday Apartment for Rent Maharagama ( Short Term )",
+    "price": "Rs 6,500 /night (~ 552.500 ₫)",
+    "url": "https://ikman.lk/en/ad/fully-furnished-holiday-apartment-for-rent-maharagama-short-term-for-rent-colombo-4",
+    "rawPrice": 6500,
+    "timestamp": "18 Dec 3:52 pm",
+    "gender": "Cả hai"
   }
 ]

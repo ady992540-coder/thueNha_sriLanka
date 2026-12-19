@@ -11598,5 +11598,45 @@
     "rawPrice": 20000,
     "timestamp": "17 Dec 4:06 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9352,
+    "title": "Single/Sharing Room For Rent In Navinna(Girls Only) Maharagama",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/single-sharing-room-for-rent-in-navinnagirls-only-maharagama-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "18 Dec 10:50 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9357,
+    "title": "Rooms For Rent In Nugegoda Wijerama",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-in-nugegoda-wijerama-for-rent-colombo-6",
+    "rawPrice": 45000,
+    "timestamp": "19 Dec 6:20 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9362,
+    "title": "Rooms For Rent – Nugegoda",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-nugegoda-for-rent-colombo-29",
+    "rawPrice": 35000,
+    "timestamp": "18 Dec 2:23 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9367,
+    "title": "Nugegoda Annex For Rent",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/nugegoda-annex-for-rent-for-rent-colombo-7",
+    "rawPrice": 45000,
+    "timestamp": "18 Dec 10:49 am",
+    "gender": "Cả hai"
   }
 ]

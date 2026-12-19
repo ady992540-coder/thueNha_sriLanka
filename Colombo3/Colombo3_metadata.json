@@ -5038,5 +5038,15 @@
     "rawPrice": 45000,
     "timestamp": "08 Dec 11:21 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4549,
+    "title": "Single/Sharing Room For Rent In Navinna(Girls Only) Maharagama",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/single-sharing-room-for-rent-in-navinnagirls-only-maharagama-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "18 Dec 10:50 pm",
+    "gender": "Cả hai"
   }
 ]

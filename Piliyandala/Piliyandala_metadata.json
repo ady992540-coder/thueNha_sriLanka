@@ -6158,5 +6158,15 @@
     "rawPrice": 25000,
     "timestamp": "18 Dec 8:20 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5212,
+    "title": "Annex For Rent",
+    "price": "Rs 30,000 /tháng (~ 2.550.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-for-rent-colombo-5344",
+    "rawPrice": 30000,
+    "timestamp": "19 Dec 10:05 am",
+    "gender": "Cả hai"
   }
 ]
