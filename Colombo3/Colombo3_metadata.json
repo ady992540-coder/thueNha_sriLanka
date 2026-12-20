@@ -5048,5 +5048,35 @@
     "rawPrice": 25000,
     "timestamp": "18 Dec 10:50 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4566,
+    "title": "Sharing Space Rent - Udahamulla (Girls) After 10TH December In Nugegoda",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/sharing-space-rent-udahamulla-girls-after-10th-december-in-nugegoda-for-rent-colombo-1",
+    "rawPrice": 15000,
+    "timestamp": "20 Dec 7:51 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4571,
+    "title": "Annex for rent in Rathmalana",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-rathmalana-for-rent-colombo-146",
+    "rawPrice": 35000,
+    "timestamp": "20 Dec 1:13 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4576,
+    "title": "Rooms for rent in Rathmalana",
+    "price": "Rs 28,000 /tháng (~ 2.380.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-in-rathmalana-for-rent-colombo-50",
+    "rawPrice": 28000,
+    "timestamp": "20 Dec 1:45 am",
+    "gender": "Cả hai"
   }
 ]

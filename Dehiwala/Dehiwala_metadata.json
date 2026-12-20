@@ -9488,5 +9488,25 @@
     "rawPrice": 10000,
     "timestamp": "18 Dec 2:24 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7383,
+    "title": "Room For Rent In Kalubovila Dehiwala (Only Ladies)",
+    "price": "Rs 40,000 /tháng (~ 3.400.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-kalubovila-dehiwala-only-ladies-for-rent-colombo-1",
+    "rawPrice": 40000,
+    "timestamp": "19 Dec 11:34 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7387,
+    "title": "Apartment Room In Dehiwala",
+    "price": "Rs 60,000 /tháng (~ 5.100.000 ₫)",
+    "url": "https://ikman.lk/en/ad/apartment-room-for-rent-colombo",
+    "rawPrice": 60000,
+    "timestamp": "19 Dec 11:03 am",
+    "gender": "Cả hai"
   }
 ]

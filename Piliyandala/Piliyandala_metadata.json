@@ -6168,5 +6168,45 @@
     "rawPrice": 30000,
     "timestamp": "19 Dec 10:05 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5229,
+    "title": "Sharing Space Rent - Udahamulla (Girls) After 10TH December In Nugegoda",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/sharing-space-rent-udahamulla-girls-after-10th-december-in-nugegoda-for-rent-colombo-1",
+    "rawPrice": 15000,
+    "timestamp": "20 Dec 7:51 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5234,
+    "title": "Single/Sharing Room For Rent In Navinna(Girls Only) Maharagama",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/single-sharing-room-for-rent-in-navinnagirls-only-maharagama-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "18 Dec 10:50 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5239,
+    "title": "Rooms for rent in Rathmalana",
+    "price": "Rs 28,000 /tháng (~ 2.380.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-in-rathmalana-for-rent-colombo-50",
+    "rawPrice": 28000,
+    "timestamp": "20 Dec 1:45 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5244,
+    "title": "Annex For Small Family In Dehiwala",
+    "price": "Rs 120,000 /tháng (~ 10.200.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-small-family-for-rent-colombo",
+    "rawPrice": 120000,
+    "timestamp": "16 Dec 6:30 pm",
+    "gender": "Cả hai"
   }
 ]

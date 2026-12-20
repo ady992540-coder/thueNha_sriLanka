@@ -11638,5 +11638,35 @@
     "rawPrice": 45000,
     "timestamp": "18 Dec 10:49 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9384,
+    "title": "Rooms With 1 Shared Bathroom For Rent In Nugegoda",
+    "price": "Rs 70,000 /tháng (~ 5.950.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-with-1-shared-bathroom-for-rent-in-nugegoda-for-rent-colombo",
+    "rawPrice": 70000,
+    "timestamp": "19 Dec 4:55 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9388,
+    "title": "Rooms for rent in Rathmalana",
+    "price": "Rs 28,000 /tháng (~ 2.380.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-in-rathmalana-for-rent-colombo-50",
+    "rawPrice": 28000,
+    "timestamp": "20 Dec 1:45 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9393,
+    "title": "Annex for rent in Rathmalana",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-rathmalana-for-rent-colombo-146",
+    "rawPrice": 35000,
+    "timestamp": "20 Dec 1:13 am",
+    "gender": "Cả hai"
   }
 ]
