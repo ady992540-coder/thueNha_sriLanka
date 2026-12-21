@@ -8178,5 +8178,15 @@
     "rawPrice": 15000,
     "timestamp": "19 Dec 1:41 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6566,
+    "title": "Room Rent In Maharagama",
+    "price": "Rs 20,000 /tháng (~ 1.700.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-rent-in-maharagama-for-rent-colombo-18",
+    "rawPrice": 20000,
+    "timestamp": "21 Dec 10:13 am",
+    "gender": "Cả hai"
   }
 ]

@@ -5078,5 +5078,15 @@
     "rawPrice": 28000,
     "timestamp": "20 Dec 1:45 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4601,
+    "title": "Apartment Room In Dehiwala",
+    "price": "Rs 60,000 /tháng (~ 5.100.000 ₫)",
+    "url": "https://ikman.lk/en/ad/apartment-room-for-rent-colombo",
+    "rawPrice": 60000,
+    "timestamp": "19 Dec 11:03 am",
+    "gender": "Cả hai"
   }
 ]
