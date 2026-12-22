@@ -6208,5 +6208,15 @@
     "rawPrice": 120000,
     "timestamp": "16 Dec 6:30 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5261,
+    "title": "Room For Rent In Batharamulla (Girls Only)",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-batharamulla-girls-only-for-rent-colombo-1",
+    "rawPrice": 35000,
+    "timestamp": "19 Dec 10:07 am",
+    "gender": "Cả hai"
   }
 ]

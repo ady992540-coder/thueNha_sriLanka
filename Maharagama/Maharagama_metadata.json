@@ -8188,5 +8188,25 @@
     "rawPrice": 20000,
     "timestamp": "21 Dec 10:13 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6583,
+    "title": "Annex for Rent Pannipitiya",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-for-rent-colombo-5346",
+    "rawPrice": 25000,
+    "timestamp": "21 Dec 3:57 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6588,
+    "title": "Sharing Room ( Ground Floor) Rent in Maharagama, Nawinna",
+    "price": "Rs 12,000 /tháng (~ 1.020.000 ₫)",
+    "url": "https://ikman.lk/en/ad/sharing-room-ground-floor-rent-in-maharagama-nawinna-for-rent-colombo",
+    "rawPrice": 12000,
+    "timestamp": "21 Dec 10:40 am",
+    "gender": "Cả hai"
   }
 ]
