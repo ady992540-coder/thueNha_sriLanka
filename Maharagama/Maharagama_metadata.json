@@ -8208,5 +8208,15 @@
     "rawPrice": 12000,
     "timestamp": "21 Dec 10:40 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6601,
+    "title": "Annex For Rent in Maharagama Town Center",
+    "price": "Rs 27,000 /tháng (~ 2.295.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-maharagama-town-center-for-rent-colombo",
+    "rawPrice": 27000,
+    "timestamp": "22 Dec 4:08 pm",
+    "gender": "Cả hai"
   }
 ]

@@ -5088,5 +5088,25 @@
     "rawPrice": 60000,
     "timestamp": "19 Dec 11:03 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4618,
+    "title": "Room For Rent In Batharamulla (Girls Only)",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-batharamulla-girls-only-for-rent-colombo-1",
+    "rawPrice": 35000,
+    "timestamp": "19 Dec 10:07 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4621,
+    "title": "Room Rental For Girls Nugegoda/Maharagama",
+    "price": "Rs 7,500 /tháng (~ 637.500 ₫)",
+    "url": "https://ikman.lk/en/ad/room-rental-for-girls-nugegoda-maharagama-for-rent-colombo-1",
+    "rawPrice": 7500,
+    "timestamp": "30 Oct 4:28 pm",
+    "gender": "Cả hai"
   }
 ]

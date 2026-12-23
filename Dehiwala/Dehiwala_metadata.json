@@ -9508,5 +9508,55 @@
     "rawPrice": 60000,
     "timestamp": "19 Dec 11:03 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7401,
+    "title": "Ladies Room For Rent - Dehiwela",
+    "price": "Rs 16,000 /tháng (~ 1.360.000 ₫)",
+    "url": "https://ikman.lk/en/ad/ladies-room-for-rent-dehiwela-for-rent-colombo",
+    "rawPrice": 16000,
+    "timestamp": "22 Dec 10:40 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7406,
+    "title": "Room For Rent Dehiwala (Girls Only)",
+    "price": "Rs 24,000 /tháng (~ 2.040.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-dehiwala-girls-only-for-rent-colombo-4",
+    "rawPrice": 24000,
+    "timestamp": "21 Dec 8:32 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7411,
+    "title": "Single Room For Rent In Dehiwala - Gents Only",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/single-room-for-rent-in-dehiwala-gents-only-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "21 Dec 3:46 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7416,
+    "title": "Room For Rent (Girls) Dehiwala",
+    "price": "Rs 20,000 /tháng (~ 1.700.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-girls-dehiwala-for-rent-colombo-1",
+    "rawPrice": 20000,
+    "timestamp": "21 Dec 3:35 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7421,
+    "title": "Annex For Rent In Dehiwala",
+    "price": "Rs 50,000 /tháng (~ 4.250.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-dehiwala-for-rent-colombo-719",
+    "rawPrice": 50000,
+    "timestamp": "22 Dec 9:56 am",
+    "gender": "Cả hai"
   }
 ]

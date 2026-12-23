@@ -6218,5 +6218,15 @@
     "rawPrice": 35000,
     "timestamp": "19 Dec 10:07 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5278,
+    "title": "Boarding Room for Ladies – Piliyandala",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/boarding-room-for-ladies-piliyandala-for-rent-colombo",
+    "rawPrice": 15000,
+    "timestamp": "21 Dec 12:20 pm",
+    "gender": "Cả hai"
   }
 ]
