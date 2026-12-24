@@ -5108,5 +5108,25 @@
     "rawPrice": 7500,
     "timestamp": "30 Oct 4:28 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4636,
+    "title": "annex for rent in dehiwala",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-dehiwala-for-rent-colombo-718",
+    "rawPrice": 25000,
+    "timestamp": "08 Dec 11:21 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4639,
+    "title": "Lady / Female Student Boarding Room Near Wijerama Juntion Nugegoda",
+    "price": "Rs 8,000 /tháng (~ 680.000 ₫)",
+    "url": "https://ikman.lk/en/ad/lady-female-student-boarding-room-near-wijerama-juntion-nugegoda-for-rent-colombo-1",
+    "rawPrice": 8000,
+    "timestamp": "24 Dec 10:59 am",
+    "gender": "Cả hai"
   }
 ]

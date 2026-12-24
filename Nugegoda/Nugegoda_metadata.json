@@ -11728,5 +11728,35 @@
     "rawPrice": 20000,
     "timestamp": "21 Dec 10:30 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9457,
+    "title": "Lady / Female Student Boarding Room Near Wijerama Juntion Nugegoda",
+    "price": "Rs 8,000 /tháng (~ 680.000 ₫)",
+    "url": "https://ikman.lk/en/ad/lady-female-student-boarding-room-near-wijerama-juntion-nugegoda-for-rent-colombo-1",
+    "rawPrice": 8000,
+    "timestamp": "24 Dec 10:59 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9462,
+    "title": "Nugegoda Room for Rent",
+    "price": "Rs 15,500 /tháng (~ 1.317.500 ₫)",
+    "url": "https://ikman.lk/en/ad/nugegoda-room-for-rent-for-rent-colombo-21",
+    "rawPrice": 15500,
+    "timestamp": "24 Dec 9:34 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9463,
+    "title": "Lake House Student Accommodation/ Rent In Nugegoda - Females Only",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/lake-house-student-accommodation-rent-in-nugegoda-females-only-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "23 Dec 9:37 pm",
+    "gender": "Cả hai"
   }
 ]
