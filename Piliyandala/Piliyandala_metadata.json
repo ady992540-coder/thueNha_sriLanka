@@ -6228,5 +6228,15 @@
     "rawPrice": 15000,
     "timestamp": "21 Dec 12:20 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5295,
+    "title": "Annex For Rent in Bokundara, Piliyandala",
+    "price": "Rs 38,000 /tháng (~ 3.230.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-bokundara-piliyandala-for-rent-colombo-1",
+    "rawPrice": 38000,
+    "timestamp": "24 Dec 12:46 pm",
+    "gender": "Cả hai"
   }
 ]

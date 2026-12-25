@@ -5128,5 +5128,15 @@
     "rawPrice": 8000,
     "timestamp": "24 Dec 10:59 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4654,
+    "title": "Room For Rent In Arangala, Malabe – Male Working Professionals",
+    "price": "Rs 28,000 /tháng (~ 2.380.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-arangala-malabe-male-working-professionals-for-rent-colombo",
+    "rawPrice": 28000,
+    "timestamp": "17 Nov 8:06 pm",
+    "gender": "Cả hai"
   }
 ]
