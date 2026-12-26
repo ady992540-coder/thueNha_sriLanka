@@ -11768,5 +11768,25 @@
     "rawPrice": 45000,
     "timestamp": "24 Dec 12:24 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9493,
+    "title": "Rooms For Rent Girls In Delkada, Nugegoda",
+    "price": "Rs 16,000 /tháng (~ 1.360.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-girls-in-delkada-for-rent-colombo-6",
+    "rawPrice": 16000,
+    "timestamp": "25 Dec 7:14 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9498,
+    "title": "Room For Rent In Nugegoda",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-nugegoda-for-rent-colombo-1373",
+    "rawPrice": 35000,
+    "timestamp": "25 Dec 6:53 pm",
+    "gender": "Cả hai"
   }
 ]
