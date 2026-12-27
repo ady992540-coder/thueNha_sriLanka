@@ -11788,5 +11788,45 @@
     "rawPrice": 35000,
     "timestamp": "25 Dec 6:53 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9511,
+    "title": "Single Rooms For Ladies At Nugegoda",
+    "price": "Rs 30,000 /tháng (~ 2.550.000 ₫)",
+    "url": "https://ikman.lk/en/ad/single-rooms-for-ladies-at-nugegoda-for-rent-colombo",
+    "rawPrice": 30000,
+    "timestamp": "26 Dec 5:24 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9516,
+    "title": "Room For Rent Nugegoda",
+    "price": "Rs 15,500 /tháng (~ 1.317.500 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-nugegoda-for-rent-colombo-576",
+    "rawPrice": 15500,
+    "timestamp": "27 Dec 8:57 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9521,
+    "title": "Annex for Rent in Nugegoda",
+    "price": "Rs 65,000 /tháng (~ 5.525.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-nugegoda-for-rent-colombo-721",
+    "rawPrice": 65000,
+    "timestamp": "26 Dec 10:03 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9526,
+    "title": "Single Room For Rent In Udahamulla, Nugegoda",
+    "price": "Rs 30,000 /tháng (~ 2.550.000 ₫)",
+    "url": "https://ikman.lk/en/ad/single-room-for-rent-in-udahamulla-nugegoda-for-rent-colombo",
+    "rawPrice": 30000,
+    "timestamp": "26 Dec 12:32 pm",
+    "gender": "Cả hai"
   }
 ]

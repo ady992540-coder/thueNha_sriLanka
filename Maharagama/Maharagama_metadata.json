@@ -8238,5 +8238,25 @@
     "rawPrice": 50000,
     "timestamp": "26 Dec 7:50 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6652,
+    "title": "Shearing Room with 3 Meals Girl students / Working Professional girls",
+    "price": "Rs 40,000 /tháng (~ 3.400.000 ₫)",
+    "url": "https://ikman.lk/en/ad/shearing-room-with-3-meals-girl-students-working-professional-girls-for-rent-colombo",
+    "rawPrice": 40000,
+    "timestamp": "27 Dec 10:06 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6657,
+    "title": "Annex For Ladies In Nawinna Maharagama",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-ladies-in-nawinna-maharagama-for-rent-colombo-2",
+    "rawPrice": 45000,
+    "timestamp": "27 Dec 10:23 am",
+    "gender": "Cả hai"
   }
 ]
