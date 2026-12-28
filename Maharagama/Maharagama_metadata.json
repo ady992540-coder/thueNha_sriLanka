@@ -8258,5 +8258,15 @@
     "rawPrice": 45000,
     "timestamp": "27 Dec 10:23 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6670,
+    "title": "Annex For Rent In Maharagama",
+    "price": "Rs 65,000 /tháng (~ 5.525.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-maharagama-for-rent-colombo-808",
+    "rawPrice": 65000,
+    "timestamp": "27 Dec 2:56 pm",
+    "gender": "Cả hai"
   }
 ]

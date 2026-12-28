@@ -9588,5 +9588,45 @@
     "rawPrice": 16000,
     "timestamp": "27 Dec 10:32 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7489,
+    "title": "Room For Rent In Kalubovila Dehiwala (Only Ladies)",
+    "price": "Rs 40,000 /tháng (~ 3.400.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-kalubovila-dehiwala-only-ladies-for-rent-colombo-2",
+    "rawPrice": 40000,
+    "timestamp": "23 Dec 2:40 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7494,
+    "title": "Furnished Room For Rent Dehiwela Male",
+    "price": "Rs 30,000 /tháng (~ 2.550.000 ₫)",
+    "url": "https://ikman.lk/en/ad/furnished-room-for-rent-dehiwela-male-for-rent-colombo-1",
+    "rawPrice": 30000,
+    "timestamp": "27 Dec 5:06 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7497,
+    "title": "Room Rent for Kalubowila, Dehiwala - Boys Only",
+    "price": "Rs 10,000 /tháng (~ 850.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-rent-for-kalubowila-dehiwala-boys-only-for-rent-colombo-2",
+    "rawPrice": 10000,
+    "timestamp": "28 Dec 8:55 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7500,
+    "title": "furnished annex for rent in nedimala",
+    "price": "Rs 60,000 /tháng (~ 5.100.000 ₫)",
+    "url": "https://ikman.lk/en/ad/furnished-annex-for-rent-in-nedimala-for-rent-colombo-1",
+    "rawPrice": 60000,
+    "timestamp": "27 Dec 1:31 pm",
+    "gender": "Cả hai"
   }
 ]
