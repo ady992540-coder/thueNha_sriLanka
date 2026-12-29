@@ -5208,5 +5208,35 @@
     "rawPrice": 27000,
     "timestamp": "27 Dec 12:01 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4719,
+    "title": "Two Bedroom Annex Rent In Near Kottawa Arpico Super Center",
+    "price": "Rs 55,000 /tháng (~ 4.675.000 ₫)",
+    "url": "https://ikman.lk/en/ad/two-bedroom-annex-rent-in-near-kottawa-arpico-super-center-for-rent-colombo",
+    "rawPrice": 55000,
+    "timestamp": "29 Dec 9:46 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4724,
+    "title": "Rooms For Working Boys In Battaramulla",
+    "price": "Rs 16,000 /tháng (~ 1.360.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-working-boys-in-battaramulla-for-rent-colombo-1",
+    "rawPrice": 16000,
+    "timestamp": "28 Dec 12:25 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4729,
+    "title": "Rooms For Rent In Malabe",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-for-rent-colombo-2751",
+    "rawPrice": 45000,
+    "timestamp": "26 Dec 10:14 am",
+    "gender": "Cả hai"
   }
 ]
