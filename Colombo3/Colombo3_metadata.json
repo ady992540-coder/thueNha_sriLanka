@@ -5238,5 +5238,25 @@
     "rawPrice": 45000,
     "timestamp": "26 Dec 10:14 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4738,
+    "title": "Fully Furnished Room for Rent in Kaduwela",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/fully-furnished-room-for-rent-in-kaduwela-for-rent-colombo",
+    "rawPrice": 35000,
+    "timestamp": "22 Dec 12:56 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4743,
+    "title": "Rooms For Rent Working Girls - Nugegoda",
+    "price": "Rs 18,000 /tháng (~ 1.530.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-working-girls-nugegoda-for-rent-colombo",
+    "rawPrice": 18000,
+    "timestamp": "25 Nov 3:00 pm",
+    "gender": "Cả hai"
   }
 ]

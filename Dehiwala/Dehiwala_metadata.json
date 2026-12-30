@@ -9628,5 +9628,25 @@
     "rawPrice": 60000,
     "timestamp": "27 Dec 1:31 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7521,
+    "title": "Upper floor house for rent in Attidiya, Dehiwala",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/upper-floor-house-for-rent-in-attidiya-dehiwala-for-rent-colombo",
+    "rawPrice": 45000,
+    "timestamp": "30 Dec 10:24 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7526,
+    "title": "Annex For Rent In Dehiwala",
+    "price": "Rs 55,000 /tháng (~ 4.675.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-dehiwala-for-rent-colombo-721",
+    "rawPrice": 55000,
+    "timestamp": "29 Dec 12:47 pm",
+    "gender": "Cả hai"
   }
 ]

@@ -11878,5 +11878,35 @@
     "rawPrice": 23000,
     "timestamp": "28 Dec 12:26 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9580,
+    "title": "Semi Furnished Annex For Rent – Nugegoda",
+    "price": "Rs 85,000 /tháng (~ 7.225.000 ₫)",
+    "url": "https://ikman.lk/en/ad/semi-furnished-annex-for-rent-nugegoda-for-rent-colombo",
+    "rawPrice": 85000,
+    "timestamp": "26 Dec 7:08 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9585,
+    "title": "Nugegoda Edirigoda Road 1 Bed Room Annex For Rent",
+    "price": "Rs 50,000 /tháng (~ 4.250.000 ₫)",
+    "url": "https://ikman.lk/en/ad/nugegoda-edirigoda-road-1-bed-room-annex-for-rent-for-rent-colombo",
+    "rawPrice": 50000,
+    "timestamp": "30 Dec 6:35 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9590,
+    "title": "Room For Rent Working Girls - Wijerama In Nugegoda",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-working-girls-wijerama-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "29 Dec 3:15 pm",
+    "gender": "Cả hai"
   }
 ]
