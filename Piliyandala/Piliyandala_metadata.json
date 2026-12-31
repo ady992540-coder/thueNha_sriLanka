@@ -6248,5 +6248,65 @@
     "rawPrice": 5000,
     "timestamp": "28 Dec 4:48 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5329,
+    "title": "Room For Rent In Nugegoda",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-nugegoda-for-rent-colombo-1370",
+    "rawPrice": 15000,
+    "timestamp": "28 Dec 2:51 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5331,
+    "title": "Annex Piliyandala",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-piliyandala-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "30 Dec 4:10 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5336,
+    "title": "Rooms For Rent In Malabe",
+    "price": "Rs 45,000 /tháng (~ 3.825.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-for-rent-colombo-2751",
+    "rawPrice": 45000,
+    "timestamp": "26 Dec 10:14 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5341,
+    "title": "Rooms For Rent Girls – Kothalawala",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-girls-kothalawala-for-rent-colombo-2",
+    "rawPrice": 15000,
+    "timestamp": "18 Nov 8:26 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5346,
+    "title": "Room For Rent In Arangala, Malabe – Male Working Professionals",
+    "price": "Rs 28,000 /tháng (~ 2.380.000 ₫)",
+    "url": "https://ikman.lk/en/ad/room-for-rent-in-arangala-malabe-male-working-professionals-for-rent-colombo",
+    "rawPrice": 28000,
+    "timestamp": "17 Nov 8:06 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5359,
+    "title": "Two Bedroom Annex Rent In Near Kottawa Arpico Super Center",
+    "price": "Rs 55,000 /tháng (~ 4.675.000 ₫)",
+    "url": "https://ikman.lk/en/ad/two-bedroom-annex-rent-in-near-kottawa-arpico-super-center-for-rent-colombo",
+    "rawPrice": 55000,
+    "timestamp": "29 Dec 9:46 am",
+    "gender": "Cả hai"
   }
 ]

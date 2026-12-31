@@ -5258,5 +5258,15 @@
     "rawPrice": 18000,
     "timestamp": "25 Nov 3:00 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 4756,
+    "title": "Boarding Place For 3 Girls, Nearest To The Sliit Campus Malabe",
+    "price": "Rs 13,000 /tháng (~ 1.105.000 ₫)",
+    "url": "https://ikman.lk/en/ad/boarding-place-for-3-girls-nearest-to-the-sliit-campus-malabe-for-rent-colombo",
+    "rawPrice": 13000,
+    "timestamp": "24 Dec 12:31 pm",
+    "gender": "Cả hai"
   }
 ]

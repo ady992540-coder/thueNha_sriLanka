@@ -11908,5 +11908,25 @@
     "rawPrice": 25000,
     "timestamp": "29 Dec 3:15 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9599,
+    "title": "Boarding Place In Nugegoda For Girls",
+    "price": "Rs 10,000 /tháng (~ 850.000 ₫)",
+    "url": "https://ikman.lk/en/ad/boarding-place-in-nugegoda-for-girls-for-rent-colombo",
+    "rawPrice": 10000,
+    "timestamp": "31 Dec 10:50 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9602,
+    "title": "Nugegoda Room For Rent Sharing Basis - 2 Beds Working Male In",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/nugegoda-room-for-rent-sharing-basis-2-beds-working-male-in-for-rent-colombo",
+    "rawPrice": 25000,
+    "timestamp": "30 Dec 12:35 pm",
+    "gender": "Cả hai"
   }
 ]
