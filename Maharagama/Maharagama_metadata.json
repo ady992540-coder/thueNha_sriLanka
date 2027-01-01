@@ -8288,5 +8288,35 @@
     "rawPrice": 35000,
     "timestamp": "29 Dec 3:38 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6710,
+    "title": "මහරගම මහමෙගවත්ත පාරේ කාමර එකක් ( sharing )කුලියට දීමට ඇත",
+    "price": "Rs 15,000 /tháng (~ 1.275.000 ₫)",
+    "url": "https://ikman.lk/en/ad/mhrgm-mhmegvtt-paaree-kaamr-ekk-sharing-kuliytt-diimtt-aet-for-rent-colombo",
+    "rawPrice": 15000,
+    "timestamp": "01 Jan 11:06 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6718,
+    "title": "Rooms Rent In Maharagama",
+    "price": "Rs 20,000 /tháng (~ 1.700.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-rent-in-maharagama-for-rent-colombo",
+    "rawPrice": 20000,
+    "timestamp": "31 Dec 9:12 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 6722,
+    "title": "Two - Annex House For Rent Wela Road, Maharagama",
+    "price": "Rs 100,000 /tháng (~ 8.500.000 ₫)",
+    "url": "https://ikman.lk/en/ad/two-annex-house-for-rent-wela-road-maharagama-for-rent-colombo",
+    "rawPrice": 100000,
+    "timestamp": "31 Dec 4:27 pm",
+    "gender": "Cả hai"
   }
 ]

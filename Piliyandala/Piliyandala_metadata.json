@@ -6308,5 +6308,35 @@
     "rawPrice": 55000,
     "timestamp": "29 Dec 9:46 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5376,
+    "title": "Fully Furnished Room for Rent in Kaduwela",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/fully-furnished-room-for-rent-in-kaduwela-for-rent-colombo",
+    "rawPrice": 35000,
+    "timestamp": "22 Dec 12:56 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5381,
+    "title": "Boarding Place For 3 Girls, Nearest To The Sliit Campus Malabe",
+    "price": "Rs 13,000 /tháng (~ 1.105.000 ₫)",
+    "url": "https://ikman.lk/en/ad/boarding-place-for-3-girls-nearest-to-the-sliit-campus-malabe-for-rent-colombo",
+    "rawPrice": 13000,
+    "timestamp": "24 Dec 12:31 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 5386,
+    "title": "Rooms For Working Boys In Battaramulla",
+    "price": "Rs 16,000 /tháng (~ 1.360.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-working-boys-in-battaramulla-for-rent-colombo-1",
+    "rawPrice": 16000,
+    "timestamp": "28 Dec 12:25 pm",
+    "gender": "Cả hai"
   }
 ]

@@ -9678,5 +9678,15 @@
     "rawPrice": 200000,
     "timestamp": "30 Dec 12:44 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7563,
+    "title": "Single Room For Rent In Dehiwala",
+    "price": "Rs 25,000 /tháng (~ 2.125.000 ₫)",
+    "url": "https://ikman.lk/en/ad/single-room-for-rent-for-rent-colombo-51",
+    "rawPrice": 25000,
+    "timestamp": "31 Dec 11:06 pm",
+    "gender": "Cả hai"
   }
 ]

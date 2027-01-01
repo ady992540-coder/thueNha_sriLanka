@@ -11928,5 +11928,15 @@
     "rawPrice": 25000,
     "timestamp": "30 Dec 12:35 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9617,
+    "title": "Nugegoda Pagoda 1 Bed Room Annex For Rent",
+    "price": "Rs 50,000 /tháng (~ 4.250.000 ₫)",
+    "url": "https://ikman.lk/en/ad/nugegoda-pagoda-1-bed-room-annex-for-rent-for-rent-colombo",
+    "rawPrice": 50000,
+    "timestamp": "01 Jan 11:11 am",
+    "gender": "Cả hai"
   }
 ]
