@@ -9688,5 +9688,75 @@
     "rawPrice": 25000,
     "timestamp": "31 Dec 11:06 pm",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7580,
+    "title": "Boarding Place For 3 Girls, Nearest To The Sliit Campus Malabe",
+    "price": "Rs 13,000 /tháng (~ 1.105.000 ₫)",
+    "url": "https://ikman.lk/en/ad/boarding-place-for-3-girls-nearest-to-the-sliit-campus-malabe-for-rent-colombo",
+    "rawPrice": 13000,
+    "timestamp": "02 Jan 10:09 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7585,
+    "title": "Rooms for rent in Rathmalana",
+    "price": "Rs 22,000 /tháng (~ 1.870.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-in-rathmalana-for-rent-colombo-48",
+    "rawPrice": 22000,
+    "timestamp": "28 Dec 11:48 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7590,
+    "title": "Annex for rent in Rathmalana",
+    "price": "Rs 35,000 /tháng (~ 2.975.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-for-rent-in-rathmalana-for-rent-colombo-146",
+    "rawPrice": 35000,
+    "timestamp": "28 Dec 11:48 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7595,
+    "title": "Rooms For Working Boys In Battaramulla",
+    "price": "Rs 16,000 /tháng (~ 1.360.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-working-boys-in-battaramulla-for-rent-colombo-1",
+    "rawPrice": 16000,
+    "timestamp": "28 Dec 12:25 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7600,
+    "title": "Rooms For Rent Working Girls - Nugegoda",
+    "price": "Rs 18,000 /tháng (~ 1.530.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-working-girls-nugegoda-for-rent-colombo",
+    "rawPrice": 18000,
+    "timestamp": "25 Nov 3:00 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7617,
+    "title": "Nugegoda Room for Rent",
+    "price": "Rs 15,500 /tháng (~ 1.317.500 ₫)",
+    "url": "https://ikman.lk/en/ad/nugegoda-room-for-rent-for-rent-colombo-21",
+    "rawPrice": 15500,
+    "timestamp": "28 Dec 12:02 pm",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 7618,
+    "title": "Rooms for rent in Rathmalana",
+    "price": "Rs 28,000 /tháng (~ 2.380.000 ₫)",
+    "url": "https://ikman.lk/en/ad/rooms-for-rent-in-rathmalana-for-rent-colombo-50",
+    "rawPrice": 28000,
+    "timestamp": "28 Dec 11:48 am",
+    "gender": "Cả hai"
   }
 ]

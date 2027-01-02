@@ -11938,5 +11938,25 @@
     "rawPrice": 50000,
     "timestamp": "01 Jan 11:11 am",
     "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9634,
+    "title": "Annex In Nugegoda",
+    "price": "Rs 30,000 /tháng (~ 2.550.000 ₫)",
+    "url": "https://ikman.lk/en/ad/annex-in-nugegoda-for-rent-colombo-377",
+    "rawPrice": 30000,
+    "timestamp": "02 Jan 8:52 am",
+    "gender": "Cả hai"
+  },
+  {
+    "success": true,
+    "messageId": 9635,
+    "title": "Available for Short Term Rent",
+    "price": "Rs 200,000 /tháng (~ 17.000.000 ₫)",
+    "url": "https://ikman.lk/en/ad/available-for-short-term-rent-for-rent-colombo",
+    "rawPrice": 200000,
+    "timestamp": "01 Jan 1:00 pm",
+    "gender": "Cả hai"
   }
 ]
